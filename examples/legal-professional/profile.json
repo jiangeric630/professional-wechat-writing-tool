@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "profile_id": "legal-professional-demo",
+  "language": "zh-CN",
+  "publisher_label": "明理专业写作实验室",
+  "target_audience": "需要理解专业规则适用条件的法律与企业实务人员",
+  "purpose": "提供可核查的规则解释和行动边界",
+  "article_types": ["规则解释", "案例方法", "程序说明"],
+  "length": {"short_max": 800, "standard_min": 1500, "standard_max": 2500},
+  "source_policy": {
+    "require_traceable_sources": true,
+    "allow_unpublished_materials": false,
+    "allowed_roots": ["sources"],
+    "preferred_source_types": ["官方原文", "一手材料", "专业资料"]
+  },
+  "risk_policy": {
+    "high_risk_triggers": ["法律结论", "具体案件", "个人信息", "机构能力", "来源冲突"],
+    "forbidden_content": ["真实客户名", "内部项目代号"],
+    "require_safety_review": true
+  },
+  "review_policy": {
+    "human_spec_approval": true,
+    "human_outline_approval": true,
+    "human_final_approval": true,
+    "independent_fact_review": true,
+    "publication_requires_separate_confirmation": true,
+    "max_revision_rounds": 2
+  },
+  "style": {
+    "tone": "克制、清楚、专业，不以术语堆砌代替解释",
+    "opening_max_chars": 200,
+    "standard_sections": [4, 5],
+    "paragraph_review_chars": 150,
+    "sentence_review_chars": 60
+  },
+  "privacy": {
+    "deny_terms": ["真实客户名", "内部项目代号"],
+    "deny_path_patterns": ["private-sources", "client-files"],
+    "block_common_pii": true
+  },
+  "output": {"root": "workspace", "h2_status": "reviewed_unpublished"}
+}

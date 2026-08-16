@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "profile_id": "industry-analysis-demo",
+  "language": "zh-CN",
+  "publisher_label": "澄川产业观察",
+  "target_audience": "希望快速理解产业变化的产品经理与经营者",
+  "purpose": "解释变化机制并提供可验证的观察框架",
+  "article_types": ["趋势分析", "产品拆解", "经营复盘"],
+  "length": {"short_max": 600, "standard_min": 1200, "standard_max": 2000},
+  "source_policy": {
+    "require_traceable_sources": true,
+    "allow_unpublished_materials": false,
+    "allowed_roots": ["sources"],
+    "preferred_source_types": ["官方公告", "公司原始披露", "公开数据"]
+  },
+  "risk_policy": {
+    "high_risk_triggers": ["投资建议", "未公开经营数据", "客户信息", "精确市场份额"],
+    "forbidden_content": ["未发布产品代号", "真实客户清单"],
+    "require_safety_review": true
+  },
+  "review_policy": {
+    "human_spec_approval": true,
+    "human_outline_approval": true,
+    "human_final_approval": true,
+    "independent_fact_review": true,
+    "publication_requires_separate_confirmation": true,
+    "max_revision_rounds": 2
+  },
+  "style": {
+    "tone": "直接、具体，以机制和证据为中心",
+    "opening_max_chars": 160,
+    "standard_sections": [3, 5],
+    "paragraph_review_chars": 130,
+    "sentence_review_chars": 55
+  },
+  "privacy": {
+    "deny_terms": ["未发布产品代号", "真实客户清单"],
+    "deny_path_patterns": ["confidential-data", "internal-roadmap"],
+    "block_common_pii": true
+  },
+  "output": {"root": "workspace", "h2_status": "reviewed_unpublished"}
+}

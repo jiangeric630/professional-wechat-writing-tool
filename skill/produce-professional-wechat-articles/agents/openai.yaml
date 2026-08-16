@@ -1,0 +1,4 @@
+interface:
+  display_name: "专业公众号文章工作流"
+  short_description: "以来源核验、分级审校与人工关卡生产专业公众号文章内容"
+  default_prompt: "Use $produce-professional-wechat-articles to create a source-traceable professional WeChat article from my profile and materials."
